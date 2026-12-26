@@ -27,6 +27,15 @@ search 31 leagues for someone who fixes that specific thing, then I ask whether 
 | Goals far from xG | 17 | **0** |
 | Club decisions | 10 | 0 |
 
+## What a club page looks like
+
+In the full document every club gets one page. This is Sassuolo: 15th, 34 goals conceded and three gaps to fill.
+
+![The Sassuolo page: three signings with their numbers, touch maps, plan B, problems solved in house and departures](docs/sassuolo.png)
+
+On the left, where the team stands and how it would line up after the window. In the middle, each problem with the
+player I would sign for it (maps drawn from FotMob data). At the bottom, the plan B, what I would fix without buying, who leaves and what stays open.
+
 ## A great season in Denmark is not a great season in the Premier League
 
 This is the heart of the project. The same numbers mean different things in different leagues, so each score is
