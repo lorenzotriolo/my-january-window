@@ -8,7 +8,7 @@ search 31 leagues for someone who fixes that specific thing, then I ask whether 
 | 20 clubs | 88 problems | 42 signings | 46 problems solved without buying |
 |---|---|---|---|
 
-[The 42 signings](data/signings.csv) · [How it works](#how-it-works) · [The data](#the-data) · [Run it](#run-it) · [Limits](#limits)
+**[Read the document (PDF, 24 pages)](my-january-window.pdf)** · [The 42 signings](data/signings.csv) · [How it works](#how-it-works) · [The data](#the-data) · [Run it](#run-it) · [Limits](#limits)
 
 ## Three questions for every club
 
@@ -29,7 +29,7 @@ search 31 leagues for someone who fixes that specific thing, then I ask whether 
 
 ## What a club page looks like
 
-In the full document every club gets one page. This is Sassuolo: 15th, 34 goals conceded and three gaps to fill.
+In the [full document](my-january-window.pdf) every club gets one page. This is Sassuolo: 15th, 34 goals conceded and three gaps to fill.
 
 ![The Sassuolo page: three signings with their numbers, touch maps, plan B, problems solved in house and departures](docs/sassuolo.png)
 
