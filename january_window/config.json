@@ -1,0 +1,127 @@
+{
+  "points_per_strength": 0.082,
+  "min_peers": 12,
+  "search_min_minutes": 400,
+  "before_min_minutes": 700,
+  "after_min_minutes": 450,
+  "calibration_metrics": {
+    "CB": [
+      "tackles",
+      "interceptions",
+      "recoveries",
+      "defensive_actions",
+      "accurate_passes"
+    ],
+    "FB": [
+      "tackles",
+      "interceptions",
+      "recoveries",
+      "chances_created",
+      "dribbles_won",
+      "accurate_passes"
+    ],
+    "MF": [
+      "tackles",
+      "interceptions",
+      "recoveries",
+      "accurate_passes",
+      "chances_created",
+      "dribbles_won"
+    ],
+    "AM": [
+      "dribbles_won",
+      "chances_created",
+      "touches_in_box",
+      "accurate_passes"
+    ],
+    "ST": [
+      "touches_in_box",
+      "chances_created",
+      "dribbles_won"
+    ]
+  },
+  "needs": {
+    "attacking full-back": {
+      "position": "FB",
+      "weights": {
+        "chances_created": 2,
+        "dribbles_won": 1,
+        "touches_in_box": 1,
+        "accurate_passes": 1,
+        "recoveries": 1,
+        "tackles": 1
+      }
+    },
+    "complete full-back": {
+      "position": "FB",
+      "weights": {
+        "tackles": 2,
+        "interceptions": 1,
+        "recoveries": 1,
+        "chances_created": 2,
+        "dribbles_won": 1,
+        "accurate_passes": 1
+      }
+    },
+    "centre-back who wins duels": {
+      "position": "CB",
+      "weights": {
+        "defensive_actions": 2,
+        "tackles": 1,
+        "interceptions": 2,
+        "recoveries": 1,
+        "clearances": 2
+      }
+    },
+    "centre-back who plays out": {
+      "position": "CB",
+      "weights": {
+        "accurate_passes": 3,
+        "interceptions": 2,
+        "recoveries": 1,
+        "tackles": 1,
+        "defensive_actions": 1
+      }
+    },
+    "ball-winner": {
+      "position": "MF",
+      "weights": {
+        "interceptions": 3,
+        "tackles": 2,
+        "recoveries": 2,
+        "accurate_passes": 1
+      }
+    },
+    "playmaker": {
+      "position": "MF",
+      "weights": {
+        "accurate_passes": 3,
+        "recoveries": 1,
+        "interceptions": 1,
+        "chances_created": 1,
+        "tackles": 1
+      }
+    },
+    "creator": {
+      "position": "AM",
+      "weights": {
+        "chances_created": 3,
+        "big_chances_created": 2,
+        "dribbles_won": 2,
+        "touches_in_box": 1,
+        "accurate_passes": 1
+      }
+    },
+    "striker": {
+      "position": "ST",
+      "weights": {
+        "shots": 2,
+        "shots_on_target": 2,
+        "touches_in_box": 2,
+        "chances_created": 1,
+        "big_chances_created": 1,
+        "dribbles_won": 1
+      }
+    }
+  }
+}

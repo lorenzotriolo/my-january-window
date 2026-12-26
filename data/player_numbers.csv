@@ -1,0 +1,511 @@
+club,player,metric,value,percentile
+Lazio,Tony Strata,def. actions per 90,7.2,71
+Lazio,Tony Strata,duels won,57%,67
+Lazio,Tony Strata,chances per 90,1.72,88
+Lazio,Tony Strata,big chances created,7,94
+Lazio,Tony Strata,crosses,33%,75
+Lazio,Tony Strata,dribbled past per 90,0.37,72
+Lazio,Tony Strata,aerials won,83%,91
+Lazio,Tony Strata,dispossessed per 90,0.75,19
+Lazio,Tony Strata,tackles,,59
+Lazio,Tony Strata,interceptions,,30
+Lazio,Tony Strata,recoveries,,93
+Lazio,Tony Strata,chances created,,81
+Lazio,Tony Strata,xA,,70
+Lazio,Tony Strata,dribbles,,81
+Lazio,Tony Strata,accurate passes,,74
+Lazio,Charly Horneman,goals,5,70
+Lazio,Charly Horneman,assists,3,60
+Lazio,Charly Horneman,"xG, no penalties",4.7,82
+Lazio,Charly Horneman,shots on target per 90,0.70,46
+Lazio,Charly Horneman,big chances created,12,92
+Lazio,Charly Horneman,dribbles completed,45%,44
+Lazio,Charly Horneman,duels won,42%,42
+Lazio,Charly Horneman,dispossessed per 90,1.55,46
+Lazio,Charly Horneman,dribbles,,82
+Lazio,Charly Horneman,chances created,,75
+Lazio,Charly Horneman,xA,,86
+Lazio,Charly Horneman,xG,,79
+Lazio,Charly Horneman,touches in the box,,82
+Inter,Axel Disasi,def. actions per 90,12.4,93
+Inter,Axel Disasi,duels won,67%,87
+Inter,Axel Disasi,aerials won,71%,88
+Inter,Axel Disasi,xG against per 90,2.10,8
+Inter,Axel Disasi,dribbled past per 90,0.31,61
+Inter,Axel Disasi,long balls,34%,29
+Inter,Axel Disasi,dispossessed per 90,0.10,60
+Inter,Axel Disasi,tackles,,61
+Inter,Axel Disasi,interceptions,,93
+Inter,Axel Disasi,recoveries,,27
+Inter,Axel Disasi,defensive actions,,96
+Inter,Axel Disasi,accurate passes,,27
+Inter,Axel Disasi,line-breaking passes,,32
+AC Milan,Massiré Sylla,def. actions per 90,14.8,96
+AC Milan,Massiré Sylla,duels won,74%,98
+AC Milan,Massiré Sylla,aerials won,67%,79
+AC Milan,Massiré Sylla,xG against per 90,0.95,93
+AC Milan,Massiré Sylla,dribbled past per 90,0.50,43
+AC Milan,Massiré Sylla,long balls,43%,42
+AC Milan,Massiré Sylla,dispossessed per 90,0.08,67
+AC Milan,Massiré Sylla,tackles,,96
+AC Milan,Massiré Sylla,interceptions,,95
+AC Milan,Massiré Sylla,recoveries,,98
+AC Milan,Massiré Sylla,defensive actions,,98
+AC Milan,Massiré Sylla,accurate passes,,42
+AC Milan,Massiré Sylla,line-breaking passes,,56
+Como,Tidiam Gomis,goals,3,51
+Como,Tidiam Gomis,assists,4,92
+Como,Tidiam Gomis,"xG, no penalties",4.1,71
+Como,Tidiam Gomis,shots on target per 90,1.49,73
+Como,Tidiam Gomis,big chances created,3,80
+Como,Tidiam Gomis,aerials won,15%,2
+Como,Tidiam Gomis,duels won,39%,33
+Como,Tidiam Gomis,dispossessed per 90,1.19,43
+Como,Tidiam Gomis,xG,,68
+Como,Tidiam Gomis,touches in the box,,96
+Como,Tidiam Gomis,chances created,,77
+Como,Tidiam Gomis,xA,,81
+Como,Tidiam Gomis,dribbles,,94
+Como,Ondřej Kričfaluši,def. actions per 90,10.0,57
+Como,Ondřej Kričfaluši,duels won,59%,54
+Como,Ondřej Kričfaluši,aerials won,65%,63
+Como,Ondřej Kričfaluši,xG against per 90,0.98,88
+Como,Ondřej Kričfaluši,dribbled past per 90,1.55,2
+Como,Ondřej Kričfaluši,long balls,45%,47
+Como,Ondřej Kričfaluši,dispossessed per 90,0.00,100
+Como,Ondřej Kričfaluši,tackles,,98
+Como,Ondřej Kričfaluši,interceptions,,81
+Como,Ondřej Kričfaluši,recoveries,,91
+Como,Ondřej Kričfaluši,defensive actions,,56
+Como,Ondřej Kričfaluši,accurate passes,,23
+Como,Ondřej Kričfaluši,line-breaking passes,,79
+Frosinone,Alexios Kalogeropoulos,def. actions per 90,11.5,78
+Frosinone,Alexios Kalogeropoulos,duels won,68%,89
+Frosinone,Alexios Kalogeropoulos,aerials won,73%,95
+Frosinone,Alexios Kalogeropoulos,xG against per 90,2.00,20
+Frosinone,Alexios Kalogeropoulos,dribbled past per 90,0.48,53
+Frosinone,Alexios Kalogeropoulos,long balls,52%,73
+Frosinone,Alexios Kalogeropoulos,dispossessed per 90,0.07,73
+Frosinone,Alexios Kalogeropoulos,tackles,,39
+Frosinone,Alexios Kalogeropoulos,interceptions,,91
+Frosinone,Alexios Kalogeropoulos,recoveries,,67
+Frosinone,Alexios Kalogeropoulos,defensive actions,,81
+Frosinone,Alexios Kalogeropoulos,accurate passes,,89
+Frosinone,Alexios Kalogeropoulos,line-breaking passes,,33
+Frosinone,Jacopo Gelli,def. actions per 90,10.8,85
+Frosinone,Jacopo Gelli,duels won,63%,75
+Frosinone,Jacopo Gelli,aerials won,71%,88
+Frosinone,Jacopo Gelli,xG against per 90,1.42,51
+Frosinone,Jacopo Gelli,dribbled past per 90,0.39,53
+Frosinone,Jacopo Gelli,long balls,49%,64
+Frosinone,Jacopo Gelli,dispossessed per 90,0.46,13
+Frosinone,Jacopo Gelli,tackles,,65
+Frosinone,Jacopo Gelli,interceptions,,83
+Frosinone,Jacopo Gelli,recoveries,,96
+Frosinone,Jacopo Gelli,defensive actions,,87
+Frosinone,Jacopo Gelli,accurate passes,,78
+Frosinone,Jacopo Gelli,line-breaking passes,,52
+Frosinone,Patrik Hellebrand,goals,0,
+Frosinone,Patrik Hellebrand,assists,1,50
+Frosinone,Patrik Hellebrand,chances per 90,0.85,32
+Frosinone,Patrik Hellebrand,duels won,60%,94
+Frosinone,Patrik Hellebrand,won high up per 90,0.45,43
+Frosinone,Patrik Hellebrand,long balls,83%,95
+Frosinone,Patrik Hellebrand,dispossessed per 90,0.23,95
+Frosinone,Patrik Hellebrand,tackles,,57
+Frosinone,Patrik Hellebrand,interceptions,,97
+Frosinone,Patrik Hellebrand,recoveries,,97
+Frosinone,Patrik Hellebrand,accurate passes,,98
+Frosinone,Patrik Hellebrand,line-breaking passes,,58
+Frosinone,Patrik Hellebrand,chances created,,28
+Frosinone,Patrik Hellebrand,dribbles,,60
+Bologna,Ryan Naderi,goals,11,95
+Bologna,Ryan Naderi,assists,4,82
+Bologna,Ryan Naderi,"xG, no penalties",10.0,97
+Bologna,Ryan Naderi,shots on target per 90,1.57,93
+Bologna,Ryan Naderi,big chances created,5,62
+Bologna,Ryan Naderi,aerials won,37%,54
+Bologna,Ryan Naderi,duels won,38%,25
+Bologna,Ryan Naderi,dispossessed per 90,1.71,21
+Bologna,Ryan Naderi,xG,,97
+Bologna,Ryan Naderi,touches in the box,,95
+Bologna,Ryan Naderi,chances created,,86
+Bologna,Ryan Naderi,xA,,81
+Bologna,Ryan Naderi,dribbles,,78
+Bologna,Mathias Delorge,goals,0,
+Bologna,Mathias Delorge,assists,0,
+Bologna,Mathias Delorge,chances per 90,1.54,76
+Bologna,Mathias Delorge,duels won,57%,76
+Bologna,Mathias Delorge,won high up per 90,0.45,57
+Bologna,Mathias Delorge,big chances created,3,75
+Bologna,Mathias Delorge,long balls,80%,97
+Bologna,Mathias Delorge,dispossessed per 90,0.90,46
+Bologna,Mathias Delorge,tackles,,70
+Bologna,Mathias Delorge,interceptions,,71
+Bologna,Mathias Delorge,recoveries,,41
+Bologna,Mathias Delorge,accurate passes,,80
+Bologna,Mathias Delorge,line-breaking passes,,80
+Bologna,Mathias Delorge,chances created,,79
+Bologna,Mathias Delorge,dribbles,,46
+Atalanta,Maximilian Mittelstädt,def. actions per 90,11.8,97
+Atalanta,Maximilian Mittelstädt,duels won,69%,100
+Atalanta,Maximilian Mittelstädt,chances per 90,2.76,95
+Atalanta,Maximilian Mittelstädt,big chances created,8,95
+Atalanta,Maximilian Mittelstädt,crosses,33%,80
+Atalanta,Maximilian Mittelstädt,dribbled past per 90,0.76,52
+Atalanta,Maximilian Mittelstädt,aerials won,73%,93
+Atalanta,Maximilian Mittelstädt,dispossessed per 90,0.19,85
+Atalanta,Maximilian Mittelstädt,tackles,,85
+Atalanta,Maximilian Mittelstädt,interceptions,,95
+Atalanta,Maximilian Mittelstädt,recoveries,,70
+Atalanta,Maximilian Mittelstädt,chances created,,90
+Atalanta,Maximilian Mittelstädt,xA,,90
+Atalanta,Maximilian Mittelstädt,dribbles,,80
+Atalanta,Maximilian Mittelstädt,accurate passes,,80
+Napoli,Justin Janssen,goals,3,77
+Napoli,Justin Janssen,assists,1,61
+Napoli,Justin Janssen,chances per 90,1.65,75
+Napoli,Justin Janssen,duels won,66%,95
+Napoli,Justin Janssen,won high up per 90,0.26,36
+Napoli,Justin Janssen,big chances created,4,67
+Napoli,Justin Janssen,long balls,67%,93
+Napoli,Justin Janssen,dispossessed per 90,0.40,84
+Napoli,Justin Janssen,tackles,,92
+Napoli,Justin Janssen,interceptions,,41
+Napoli,Justin Janssen,recoveries,,92
+Napoli,Justin Janssen,accurate passes,,97
+Napoli,Justin Janssen,line-breaking passes,,97
+Napoli,Justin Janssen,chances created,,77
+Napoli,Justin Janssen,dribbles,,72
+Napoli,Adam Hložek,goals,5,69
+Napoli,Adam Hložek,assists,1,59
+Napoli,Adam Hložek,"xG, no penalties",6.1,80
+Napoli,Adam Hložek,shots on target per 90,1.90,84
+Napoli,Adam Hložek,big chances created,4,82
+Napoli,Adam Hložek,aerials won,46%,61
+Napoli,Adam Hložek,duels won,48%,75
+Napoli,Adam Hložek,dispossessed per 90,1.23,39
+Napoli,Adam Hložek,xG,,87
+Napoli,Adam Hložek,touches in the box,,83
+Napoli,Adam Hložek,chances created,,47
+Napoli,Adam Hložek,xA,,70
+Napoli,Adam Hložek,dribbles,,83
+Napoli,Emanuele Rao,goals,2,66
+Napoli,Emanuele Rao,assists,1,55
+Napoli,Emanuele Rao,"xG, no penalties",2.4,77
+Napoli,Emanuele Rao,shots on target per 90,1.20,80
+Napoli,Emanuele Rao,big chances created,3,77
+Napoli,Emanuele Rao,dribbles completed,43%,41
+Napoli,Emanuele Rao,duels won,45%,55
+Napoli,Emanuele Rao,dispossessed per 90,1.50,35
+Napoli,Emanuele Rao,dribbles,,91
+Napoli,Emanuele Rao,chances created,,91
+Napoli,Emanuele Rao,xA,,62
+Napoli,Emanuele Rao,xG,,74
+Napoli,Emanuele Rao,touches in the box,,94
+Torino,Pablo Rodríguez,goals,6,92
+Torino,Pablo Rodríguez,assists,8,100
+Torino,Pablo Rodríguez,"xG, no penalties",3.6,75
+Torino,Pablo Rodríguez,shots on target per 90,0.87,61
+Torino,Pablo Rodríguez,big chances created,8,95
+Torino,Pablo Rodríguez,dribbles completed,59%,80
+Torino,Pablo Rodríguez,duels won,58%,93
+Torino,Pablo Rodríguez,dispossessed per 90,1.56,33
+Torino,Pablo Rodríguez,dribbles,,55
+Torino,Pablo Rodríguez,chances created,,90
+Torino,Pablo Rodríguez,xA,,69
+Torino,Pablo Rodríguez,xG,,63
+Torino,Pablo Rodríguez,touches in the box,,57
+Torino,Pablo Rodríguez,accurate passes,,57
+Monza,Alexander Lind,goals,8,91
+Monza,Alexander Lind,assists,5,100
+Monza,Alexander Lind,"xG, no penalties",6.2,76
+Monza,Alexander Lind,shots on target per 90,1.04,61
+Monza,Alexander Lind,big chances created,6,91
+Monza,Alexander Lind,aerials won,45%,55
+Monza,Alexander Lind,duels won,46%,58
+Monza,Alexander Lind,dispossessed per 90,2.18,12
+Monza,Alexander Lind,xG,,68
+Monza,Alexander Lind,touches in the box,,88
+Monza,Alexander Lind,chances created,,96
+Monza,Alexander Lind,xA,,84
+Monza,Alexander Lind,dribbles,,60
+Monza,Shawn Adewoye,def. actions per 90,11.9,100
+Monza,Shawn Adewoye,duels won,66%,94
+Monza,Shawn Adewoye,aerials won,59%,75
+Monza,Shawn Adewoye,xG against per 90,2.00,21
+Monza,Shawn Adewoye,dribbled past per 90,0.16,89
+Monza,Shawn Adewoye,long balls,42%,52
+Monza,Shawn Adewoye,dispossessed per 90,0.16,87
+Monza,Shawn Adewoye,tackles,,88
+Monza,Shawn Adewoye,interceptions,,93
+Monza,Shawn Adewoye,recoveries,,72
+Monza,Shawn Adewoye,defensive actions,,95
+Monza,Shawn Adewoye,accurate passes,,58
+Monza,Shawn Adewoye,line-breaking passes,,72
+Cagliari,Ibrahim Adel,goals,6,90
+Cagliari,Ibrahim Adel,assists,4,82
+Cagliari,Ibrahim Adel,"xG, no penalties",7.6,100
+Cagliari,Ibrahim Adel,shots on target per 90,1.78,94
+Cagliari,Ibrahim Adel,big chances created,5,68
+Cagliari,Ibrahim Adel,dribbles completed,40%,30
+Cagliari,Ibrahim Adel,duels won,41%,38
+Cagliari,Ibrahim Adel,dispossessed per 90,2.04,14
+Cagliari,Ibrahim Adel,dribbles,,79
+Cagliari,Ibrahim Adel,chances created,,79
+Cagliari,Ibrahim Adel,xA,,93
+Cagliari,Ibrahim Adel,xG,,96
+Cagliari,Ibrahim Adel,touches in the box,,93
+Cagliari,Oliver Braude,def. actions per 90,5.5,39
+Cagliari,Oliver Braude,duels won,60%,85
+Cagliari,Oliver Braude,chances per 90,1.80,91
+Cagliari,Oliver Braude,big chances created,5,77
+Cagliari,Oliver Braude,crosses,19%,36
+Cagliari,Oliver Braude,dribbled past per 90,0.77,58
+Cagliari,Oliver Braude,aerials won,66%,86
+Cagliari,Oliver Braude,dispossessed per 90,0.58,38
+Cagliari,Oliver Braude,tackles,,45
+Cagliari,Oliver Braude,interceptions,,18
+Cagliari,Oliver Braude,recoveries,,77
+Cagliari,Oliver Braude,chances created,,86
+Cagliari,Oliver Braude,xA,,91
+Cagliari,Oliver Braude,dribbles,,45
+Cagliari,Oliver Braude,accurate passes,,86
+Cagliari,Apostolos Konstantopoulos,def. actions per 90,11.3,82
+Cagliari,Apostolos Konstantopoulos,duels won,61%,70
+Cagliari,Apostolos Konstantopoulos,aerials won,70%,82
+Cagliari,Apostolos Konstantopoulos,xG against per 90,1.49,73
+Cagliari,Apostolos Konstantopoulos,dribbled past per 90,0.58,28
+Cagliari,Apostolos Konstantopoulos,long balls,49%,74
+Cagliari,Apostolos Konstantopoulos,dispossessed per 90,0.10,64
+Cagliari,Apostolos Konstantopoulos,tackles,,73
+Cagliari,Apostolos Konstantopoulos,interceptions,,88
+Cagliari,Apostolos Konstantopoulos,recoveries,,88
+Cagliari,Apostolos Konstantopoulos,defensive actions,,92
+Cagliari,Apostolos Konstantopoulos,accurate passes,,82
+Cagliari,Apostolos Konstantopoulos,line-breaking passes,,92
+Genoa,Josip Brekalo,goals,8,89
+Genoa,Josip Brekalo,assists,8,95
+Genoa,Josip Brekalo,"xG, no penalties",2.4,34
+Genoa,Josip Brekalo,shots on target per 90,0.82,59
+Genoa,Josip Brekalo,big chances created,9,84
+Genoa,Josip Brekalo,dribbles completed,49%,67
+Genoa,Josip Brekalo,duels won,42%,33
+Genoa,Josip Brekalo,dispossessed per 90,1.58,19
+Genoa,Josip Brekalo,dribbles,,79
+Genoa,Josip Brekalo,chances created,,98
+Genoa,Josip Brekalo,xA,,98
+Genoa,Josip Brekalo,xG,,59
+Genoa,Josip Brekalo,touches in the box,,82
+Genoa,Josip Brekalo,accurate passes,,80
+Genoa,Hampus Skoglund,def. actions per 90,6.3,35
+Genoa,Hampus Skoglund,duels won,54%,54
+Genoa,Hampus Skoglund,chances per 90,1.34,75
+Genoa,Hampus Skoglund,big chances created,1,33
+Genoa,Hampus Skoglund,crosses,17%,29
+Genoa,Hampus Skoglund,dribbled past per 90,1.13,21
+Genoa,Hampus Skoglund,aerials won,46%,29
+Genoa,Hampus Skoglund,dispossessed per 90,0.74,23
+Genoa,Hampus Skoglund,tackles,,95
+Genoa,Hampus Skoglund,interceptions,,67
+Genoa,Hampus Skoglund,recoveries,,62
+Genoa,Hampus Skoglund,chances created,,76
+Genoa,Hampus Skoglund,xA,,71
+Genoa,Hampus Skoglund,dribbles,,14
+Genoa,Hampus Skoglund,accurate passes,,95
+Sassuolo,Ahmetcan Kaplan,def. actions per 90,8.6,53
+Sassuolo,Ahmetcan Kaplan,duels won,69%,87
+Sassuolo,Ahmetcan Kaplan,aerials won,67%,79
+Sassuolo,Ahmetcan Kaplan,xG against per 90,1.49,66
+Sassuolo,Ahmetcan Kaplan,dribbled past per 90,0.91,4
+Sassuolo,Ahmetcan Kaplan,long balls,50%,60
+Sassuolo,Ahmetcan Kaplan,dispossessed per 90,0.11,56
+Sassuolo,Ahmetcan Kaplan,tackles,,98
+Sassuolo,Ahmetcan Kaplan,interceptions,,86
+Sassuolo,Ahmetcan Kaplan,recoveries,,96
+Sassuolo,Ahmetcan Kaplan,defensive actions,,49
+Sassuolo,Ahmetcan Kaplan,accurate passes,,65
+Sassuolo,Ahmetcan Kaplan,line-breaking passes,,33
+Sassuolo,Adam Markhiev,goals,4,87
+Sassuolo,Adam Markhiev,assists,4,86
+Sassuolo,Adam Markhiev,chances per 90,1.44,71
+Sassuolo,Adam Markhiev,duels won,56%,75
+Sassuolo,Adam Markhiev,won high up per 90,0.44,39
+Sassuolo,Adam Markhiev,big chances created,4,77
+Sassuolo,Adam Markhiev,long balls,69%,94
+Sassuolo,Adam Markhiev,dispossessed per 90,1.56,11
+Sassuolo,Adam Markhiev,tackles,,76
+Sassuolo,Adam Markhiev,interceptions,,47
+Sassuolo,Adam Markhiev,recoveries,,94
+Sassuolo,Adam Markhiev,accurate passes,,96
+Sassuolo,Adam Markhiev,line-breaking passes,,73
+Sassuolo,Adam Markhiev,chances created,,71
+Sassuolo,Adam Markhiev,dribbles,,90
+Sassuolo,Prince Adu,goals,3,67
+Sassuolo,Prince Adu,assists,1,65
+Sassuolo,Prince Adu,shots on target per 90,2.16,100
+Sassuolo,Prince Adu,big chances created,3,80
+Sassuolo,Prince Adu,aerials won,37%,35
+Sassuolo,Prince Adu,duels won,40%,41
+Sassuolo,Prince Adu,dispossessed per 90,1.90,20
+Sassuolo,Prince Adu,shots,,96
+Sassuolo,Prince Adu,touches in the box,,92
+Sassuolo,Prince Adu,chances created,,85
+Sassuolo,Prince Adu,dribbles,,58
+Lecce,Andrias Edmundsson,def. actions per 90,10.8,86
+Lecce,Andrias Edmundsson,duels won,55%,48
+Lecce,Andrias Edmundsson,aerials won,54%,43
+Lecce,Andrias Edmundsson,xG against per 90,1.09,88
+Lecce,Andrias Edmundsson,dribbled past per 90,0.66,25
+Lecce,Andrias Edmundsson,long balls,45%,52
+Lecce,Andrias Edmundsson,dispossessed per 90,0.07,65
+Lecce,Andrias Edmundsson,tackles,,83
+Lecce,Andrias Edmundsson,interceptions,,97
+Lecce,Andrias Edmundsson,recoveries,,93
+Lecce,Andrias Edmundsson,defensive actions,,87
+Lecce,Andrias Edmundsson,accurate passes,,64
+Lecce,Andrias Edmundsson,line-breaking passes,,59
+Lecce,Matthias Seidl,goals,1,60
+Lecce,Matthias Seidl,assists,4,73
+Lecce,Matthias Seidl,chances per 90,0.72,27
+Lecce,Matthias Seidl,duels won,63%,96
+Lecce,Matthias Seidl,won high up per 90,0.53,63
+Lecce,Matthias Seidl,big chances created,4,67
+Lecce,Matthias Seidl,long balls,67%,85
+Lecce,Matthias Seidl,dispossessed per 90,0.20,92
+Lecce,Matthias Seidl,tackles,,84
+Lecce,Matthias Seidl,interceptions,,48
+Lecce,Matthias Seidl,recoveries,,84
+Lecce,Matthias Seidl,accurate passes,,97
+Lecce,Matthias Seidl,line-breaking passes,,97
+Lecce,Matthias Seidl,chances created,,23
+Lecce,Matthias Seidl,dribbles,,16
+Fiorentina,Patrick Berg,goals,3,57
+Fiorentina,Patrick Berg,assists,2,42
+Fiorentina,Patrick Berg,recoveries per 90,6.0,86
+Fiorentina,Patrick Berg,duels won,62%,96
+Fiorentina,Patrick Berg,won high up per 90,0.89,93
+Fiorentina,Patrick Berg,long balls,61%,82
+Fiorentina,Patrick Berg,dribbled past per 90,0.60,68
+Fiorentina,Patrick Berg,dispossessed per 90,0.41,90
+Fiorentina,Patrick Berg,tackles,,78
+Fiorentina,Patrick Berg,interceptions,,68
+Fiorentina,Patrick Berg,recoveries,,86
+Fiorentina,Patrick Berg,accurate passes,,88
+Fiorentina,Patrick Berg,line-breaking passes,,83
+Fiorentina,Patrick Berg,chances created,,93
+Fiorentina,Patrick Berg,dribbles,,44
+Fiorentina,Guilherme Montóia,def. actions per 90,7.7,79
+Fiorentina,Guilherme Montóia,duels won,58%,82
+Fiorentina,Guilherme Montóia,chances per 90,2.14,89
+Fiorentina,Guilherme Montóia,big chances created,6,91
+Fiorentina,Guilherme Montóia,crosses,28%,63
+Fiorentina,Guilherme Montóia,dribbled past per 90,0.84,53
+Fiorentina,Guilherme Montóia,aerials won,58%,84
+Fiorentina,Guilherme Montóia,dispossessed per 90,0.37,46
+Fiorentina,Guilherme Montóia,tackles,,86
+Fiorentina,Guilherme Montóia,interceptions,,62
+Fiorentina,Guilherme Montóia,recoveries,,66
+Fiorentina,Guilherme Montóia,chances created,,86
+Fiorentina,Guilherme Montóia,xA,,86
+Fiorentina,Guilherme Montóia,dribbles,,34
+Fiorentina,Guilherme Montóia,accurate passes,,97
+Udinese,Alexis Trouillet,goals,0,
+Udinese,Alexis Trouillet,assists,1,62
+Udinese,Alexis Trouillet,recoveries per 90,7.6,95
+Udinese,Alexis Trouillet,duels won,56%,75
+Udinese,Alexis Trouillet,won high up per 90,0.43,51
+Udinese,Alexis Trouillet,long balls,59%,76
+Udinese,Alexis Trouillet,dribbled past per 90,0.71,63
+Udinese,Alexis Trouillet,dispossessed per 90,0.36,78
+Udinese,Alexis Trouillet,tackles,,46
+Udinese,Alexis Trouillet,interceptions,,80
+Udinese,Alexis Trouillet,recoveries,,93
+Udinese,Alexis Trouillet,accurate passes,,86
+Udinese,Alexis Trouillet,line-breaking passes,,93
+Udinese,Alexis Trouillet,chances created,,4
+Udinese,Alexis Trouillet,dribbles,,38
+Udinese,Gary Magnée,def. actions per 90,8.3,79
+Udinese,Gary Magnée,duels won,53%,54
+Udinese,Gary Magnée,chances per 90,2.94,100
+Udinese,Gary Magnée,big chances created,5,86
+Udinese,Gary Magnée,crosses,30%,75
+Udinese,Gary Magnée,dribbled past per 90,1.25,13
+Udinese,Gary Magnée,aerials won,47%,46
+Udinese,Gary Magnée,dispossessed per 90,0.59,59
+Udinese,Gary Magnée,tackles,,70
+Udinese,Gary Magnée,interceptions,,83
+Udinese,Gary Magnée,recoveries,,73
+Udinese,Gary Magnée,chances created,,97
+Udinese,Gary Magnée,xA,,87
+Udinese,Gary Magnée,dribbles,,57
+Udinese,Gary Magnée,accurate passes,,43
+Venezia,Bartosz Slisz,goals,1,51
+Venezia,Bartosz Slisz,assists,1,56
+Venezia,Bartosz Slisz,recoveries per 90,6.7,89
+Venezia,Bartosz Slisz,duels won,51%,57
+Venezia,Bartosz Slisz,won high up per 90,0.44,52
+Venezia,Bartosz Slisz,long balls,67%,92
+Venezia,Bartosz Slisz,dribbled past per 90,0.88,39
+Venezia,Bartosz Slisz,dispossessed per 90,0.94,41
+Venezia,Bartosz Slisz,tackles,,33
+Venezia,Bartosz Slisz,interceptions,,92
+Venezia,Bartosz Slisz,recoveries,,92
+Venezia,Bartosz Slisz,accurate passes,,92
+Venezia,Bartosz Slisz,line-breaking passes,,87
+Venezia,Bartosz Slisz,chances created,,38
+Venezia,Bartosz Slisz,dribbles,,79
+Venezia,Steven Nador,def. actions per 90,8.3,52
+Venezia,Steven Nador,duels won,64%,82
+Venezia,Steven Nador,aerials won,66%,75
+Venezia,Steven Nador,xG against per 90,0.90,94
+Venezia,Steven Nador,dribbled past per 90,0.13,84
+Venezia,Steven Nador,long balls,68%,96
+Venezia,Steven Nador,dispossessed per 90,0.51,9
+Venezia,Steven Nador,tackles,,75
+Venezia,Steven Nador,interceptions,,86
+Venezia,Steven Nador,recoveries,,88
+Venezia,Steven Nador,defensive actions,,46
+Venezia,Steven Nador,accurate passes,,93
+Venezia,Steven Nador,line-breaking passes,,35
+Venezia,Oscar Krusnell,def. actions per 90,6.8,56
+Venezia,Oscar Krusnell,duels won,54%,56
+Venezia,Oscar Krusnell,chances per 90,1.79,96
+Venezia,Oscar Krusnell,big chances created,8,77
+Venezia,Oscar Krusnell,crosses,18%,33
+Venezia,Oscar Krusnell,dribbled past per 90,0.77,42
+Venezia,Oscar Krusnell,aerials won,48%,35
+Venezia,Oscar Krusnell,dispossessed per 90,0.70,27
+Venezia,Oscar Krusnell,tackles,,75
+Venezia,Oscar Krusnell,interceptions,,65
+Venezia,Oscar Krusnell,recoveries,,60
+Venezia,Oscar Krusnell,chances created,,90
+Venezia,Oscar Krusnell,xA,,70
+Venezia,Oscar Krusnell,dribbles,,65
+Venezia,Oscar Krusnell,accurate passes,,85
+Parma,Isaak Touré,def. actions per 90,9.5,64
+Parma,Isaak Touré,duels won,63%,65
+Parma,Isaak Touré,aerials won,78%,93
+Parma,Isaak Touré,xG against per 90,0.86,97
+Parma,Isaak Touré,dribbled past per 90,0.15,76
+Parma,Isaak Touré,long balls,54%,68
+Parma,Isaak Touré,dispossessed per 90,0.15,49
+Parma,Isaak Touré,tackles,,50
+Parma,Isaak Touré,interceptions,,88
+Parma,Isaak Touré,recoveries,,13
+Parma,Isaak Touré,defensive actions,,71
+Parma,Isaak Touré,accurate passes,,63
+Parma,Isaak Touré,line-breaking passes,,65
+Parma,Myron van Brederode,goals,5,74
+Parma,Myron van Brederode,assists,1,39
+Parma,Myron van Brederode,"xG, no penalties",0.9,5
+Parma,Myron van Brederode,shots on target per 90,0.57,28
+Parma,Myron van Brederode,big chances created,7,76
+Parma,Myron van Brederode,dribbles completed,47%,59
+Parma,Myron van Brederode,duels won,42%,41
+Parma,Myron van Brederode,dispossessed per 90,1.93,23
+Parma,Myron van Brederode,dribbles,,85
+Parma,Myron van Brederode,chances created,,92
+Parma,Myron van Brederode,xA,,77
+Parma,Myron van Brederode,xG,,31
+Parma,Myron van Brederode,accurate passes,,92
